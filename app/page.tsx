@@ -68,11 +68,18 @@ const skills: Skill[] = [
   { name: "JavaScript", logo: "https://cdn.simpleicons.org/javascript/F7DF1E", group: "WEB" },
   { name: "React", logo: "https://cdn.simpleicons.org/react/61DAFB", group: "WEB" },
   { name: "Next.js", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg", group: "WEB" },
-{  name: "Tailwind CSS",logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4", group: "WEB"},
+  { name: "Tailwind CSS",logo: "https://cdn.simpleicons.org/tailwindcss/06B6D4", group: "WEB"},
+  { name: "TypeScript", logo: "https://cdn.simpleicons.org/typescript/3178C6", group: "WEB" },
+  
   { name: "C", logo: "https://cdn.simpleicons.org/c/659AD2",group: "CODE" },
   { name: "C++", logo: "https://cdn.simpleicons.org/cplusplus/00599C", group: "CODE" },
   { name: "Python", logo: "https://cdn.simpleicons.org/python/3776AB", group: "CODE" },
+  
 
+  { name: "Supabase", logo: "https://cdn.simpleicons.org/supabase/3FCF8E", group: "TOOLS" },
+  { name: "PostgreSQL", logo: "https://cdn.simpleicons.org/postgresql/4169E1", group: "TOOLS" },
+  { name: "Authentication", symbol: "🔐", group: "TOOLS" },
+  { name: "QR Code Generation", symbol: "▦", group: "TOOLS" },
   { name: "VS Code", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg", group: "TOOLS" },
   { name: "Vercel", logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg", group: "TOOLS" },
   { name: "Git", logo: "https://cdn.simpleicons.org/git/F05032", group: "TOOLS" },
@@ -259,6 +266,88 @@ const toggleMenu = () => {
           </div>
           <div className="project-details"><small className="kicker">SMART INDIA HACKATHON 2026</small><h3>MediIndia <em>Care.</em></h3><p>A healthcare-focused project developed with THE WISERZ team for Smart India Hackathon 2026. My contribution focused on the administrative dashboard, provider and treatment management, testing and error handling.</p><div className="project-tags"><span>Healthcare</span><span>Admin Dashboard</span><span>Provider Management</span><span>Treatment Management</span><span>Testing</span></div><div className="project-actions"><a className="primary-button" href="https://github.com/bhaveshbansal01/SIH-HACKATHON-2K26-THE-WISERZ" target="_blank" rel="noreferrer">View project on GitHub ↗</a><a className="text-link live-demo-link" href="https://mediindiacare.vercel.app/" target="_blank" rel="noreferrer">View live demo ↗</a></div></div>
         </article>
+
+        {/* PROJECT 02 - CERTIVERIFY */}
+        <article className="panel project-card">
+          <div className="project-art">
+            <div className="project-art-top">
+              <span>CERTIVERIFY</span>
+              <span>PERSONAL PROJECT / 02</span>
+            </div>
+
+            <div className="project-showcase">
+              <div className="mock-window">
+                <div className="mock-bar">
+                  <i /><i /><i />
+                  <span>CERTIFICATE DASHBOARD</span>
+                </div>
+
+                <div className="mock-body">
+                  <aside>✓<i /><i /><i /><i /></aside>
+                  <div className="mock-content">
+                    <small>CERTIVERIFY / ADMIN</small>
+                    <b>Certificate Management</b>
+                    <div className="mock-cards">
+                      <i /><i /><i />
+                    </div>
+                    <div className="mock-lines">
+                      <i /><i /><i />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <span className="project-stamp">DIGITAL<br />TRUST</span>
+            </div>
+
+            <div className="project-art-bottom">
+              <span>EDTECH · VERIFICATION</span>
+              <span>DESIGNED & BUILT BY ME</span>
+            </div>
+          </div>
+
+          <div className="project-details">
+            <small className="kicker">FULL STACK WEB APPLICATION</small>
+            <h3>Certi<em>Verify.</em></h3>
+
+            <p>
+              A digital certificate management and verification platform
+              that allows administrators to issue, manage and verify
+              certificates using unique certificate IDs and QR codes.
+              Includes PDF downloads, certificate status management
+              and secure admin authentication.
+            </p>
+
+            <div className="project-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Supabase</span>
+              <span>Tailwind CSS</span>
+              <span>QR Code</span>
+              <span>jsPDF</span>
+            </div>
+
+            <div className="project-actions">
+              <a
+                className="primary-button"
+                href="https://certiverifyy.vercel.app/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View live demo ↗
+              </a>
+
+              <a
+                className="text-link live-demo-link"
+                href="https://github.com/ekanshjindal4/certiverify"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View GitHub ↗
+              </a>
+            </div>
+          </div>
+        </article>
+
       </section>
 
       <section className="section contact-section" id="contact"><div className="panel contact-card"><span className="kicker">07 / GET IN TOUCH</span><h2>Have an idea?<br/><em>Let&apos;s connect.</em></h2><p>Open to learning, collaboration and conversations around technology and creative projects.</p><span className="contact-location">Bathinda, Punjab, India</span><div className="contact-socials"><a href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/ekanshjindal4" target="_blank" rel="noreferrer">GitHub ↗</a></div><a className="primary-button" href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">Connect with me ↗</a></div></section>
