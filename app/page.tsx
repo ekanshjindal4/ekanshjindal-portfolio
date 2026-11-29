@@ -196,7 +196,7 @@ const toggleMenu = () => {
           </div>
           <span className="float-tag tag-one">&lt;/&gt; BUILD</span><span className="float-tag tag-two">✳ CREATE</span><span className="float-tag tag-three">AI · WEB · DESIGN</span>
         </div>
-        <div className="hero-footer"><div><small>BASED IN</small><b>Bathinda, Punjab, India</b></div><a href="#about">SCROLL TO EXPLORE ↓</a><div className="hero-socials"><a href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/bhaveshbansal01/SIH-HACKATHON-2K26-THE-WISERZ" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
+        <div className="hero-footer"><div><small>BASED IN</small><b>Bathinda, Punjab, India</b></div><a href="#about">SCROLL TO EXPLORE ↓</a><div className="hero-socials"><a href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/ekanshjindal4" target="_blank" rel="noreferrer">GITHUB ↗</a></div></div>
       </section>
 
       <section className="section" id="about">
@@ -261,7 +261,7 @@ const toggleMenu = () => {
         </article>
       </section>
 
-      <section className="section contact-section" id="contact"><div className="panel contact-card"><span className="kicker">07 / GET IN TOUCH</span><h2>Have an idea?<br/><em>Let&apos;s connect.</em></h2><p>Open to learning, collaboration and conversations around technology and creative projects.</p><span className="contact-location">Bathinda, Punjab, India</span><div className="contact-socials"><a href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/bhaveshbansal01/SIH-HACKATHON-2K26-THE-WISERZ" target="_blank" rel="noreferrer">GitHub ↗</a></div><a className="primary-button" href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">Connect with me ↗</a></div></section>
+      <section className="section contact-section" id="contact"><div className="panel contact-card"><span className="kicker">07 / GET IN TOUCH</span><h2>Have an idea?<br/><em>Let&apos;s connect.</em></h2><p>Open to learning, collaboration and conversations around technology and creative projects.</p><span className="contact-location">Bathinda, Punjab, India</span><div className="contact-socials"><a href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/ekanshjindal4" target="_blank" rel="noreferrer">GitHub ↗</a></div><a className="primary-button" href="https://linkedin.com/in/ekanshjindal1" target="_blank" rel="noreferrer">Connect with me ↗</a></div></section>
       <footer className="footer"><a href="#top" className="brand"><span className="brand-avatar">EJ</span><b>Ekansh Jindal</b></a><span>© 2026 EKANSH JINDAL · STUDENT PORTFOLIO</span><a href="#top">BACK TO TOP ↑</a></footer>
     </main>
   </>
