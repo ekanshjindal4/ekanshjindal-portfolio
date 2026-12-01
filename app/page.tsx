@@ -197,8 +197,14 @@ const toggleMenu = () => {
         <div className="hero-visual">
           <div className="orbit orbit-one"/><div className="orbit orbit-two"/>
           <div className="photo-card">
-            <div className="photo-top"><span>EKANSH / PROFILE</span><span className="available">● AVAILABLE TO CONNECT</span></div>
-            <div className="photo-placeholder"><div className="photo-glow"/><strong>EJ</strong><span></span></div>
+            <div className="photo-placeholder profile-photo-wrap">
+  <img
+    src="/ekansh-profile.webp.jpeg"
+    alt="Ekansh Jindal"
+    className="profile-photo"
+  />
+  <span className="photo-ej">EJ</span>
+</div>
             <div className="photo-bottom"><b>EKANSH JINDAL</b><span>Computer Science & Engineering</span></div>
           </div>
           <span className="float-tag tag-one">&lt;/&gt; BUILD</span><span className="float-tag tag-two">✳ CREATE</span><span className="float-tag tag-three">AI · WEB · DESIGN</span>
