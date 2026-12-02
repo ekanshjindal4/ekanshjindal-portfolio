@@ -1,36 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Ekansh Jindal | Personal Portfolio
 
-## Getting Started
+A modern, responsive personal portfolio website showcasing my journey as a Computer Science Engineering student, technical skills, projects, and interests.
 
-First, run the development server:
+🌐 Live Website: https://ekanshjindal-portfolio.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+💻 GitHub Repository: https://github.com/ekanshjindal4/ekanshjindal-portfolio
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+About Me
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Hi, I'm Ekansh Jindal, a B.Tech Computer Science and Engineering student at Giani Zail Singh Campus College of Engineering and Technology, MRSPTU.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+I'm passionate about technology, web development, creative problem-solving, and learning new skills through practical projects.
 
-## Learn More
+Features
 
-To learn more about Next.js, take a look at the following resources:
+- Modern and clean user interface
+- Responsive design for mobile, tablet, and desktop
+- Dark and light themes
+- About Me section
+- Technical Skills showcase
+- Education and Journey section
+- Projects showcase
+- Contact and social media links
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Tech Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- CSS
+- Lucide Icons
 
-## Deploy on Vercel
+Website Sections
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Home: Introduction and personal profile
+- About: Background, interests, and goals
+- Skills: Technical and creative skills
+- Journey: Educational background
+- Projects: Practical development work
+- Contact: Connect with me
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Run Locally
+
+1. Clone the repository:
+   
+   git clone https://github.com/ekanshjindal4/ekanshjindal-portfolio.git
+
+2. Open the project folder:
+   
+   cd ekanshjindal-portfolio
+
+3. Install dependencies:
+   
+   npm install
+
+4. Start the development server:
+   
+   npm run dev
+
+5. Open http://localhost:3000 in your browser.
+
+Connect With Me
+
+- Portfolio: https://ekanshjindal-portfolio.vercel.app/
+- LinkedIn: https://linkedin.com/in/ekanshjindal1
+- GitHub: https://github.com/ekanshjindal4
+
+---
+
+⭐ If you like this project, feel free to explore the repository!
+
+Built with curiosity, creativity, and continuous learning by Ekansh Jindal.
